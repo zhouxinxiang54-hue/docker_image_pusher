@@ -1,1 +1,1 @@
-open-edge-platform/geti-cuda:3.4.0
+ghcr.io/open-edge-platform/geti-cuda:3.4.0
