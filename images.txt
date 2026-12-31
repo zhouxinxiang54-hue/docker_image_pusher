@@ -1,2 +1,2 @@
 #1
-ghcr.io/open-edge-platform/geti-cuda:3.4.0
+ghcr.io/casey/just:1.60.0
